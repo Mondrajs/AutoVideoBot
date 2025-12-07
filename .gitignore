@@ -1,0 +1,26 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# PyInstaller
+Worker/build/
+Worker/dist/
+*.spec
+
+# Output
+Assets/output_*.mp4
+Publish/
+
+# OS
+Thumbs.db
+.DS_Store
